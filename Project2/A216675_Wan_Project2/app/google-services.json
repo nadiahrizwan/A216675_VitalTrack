@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "552955809865",
+    "project_id": "vitaltrack-34d0d",
+    "storage_bucket": "vitaltrack-34d0d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552955809865:android:41058b54086c5ce4d4af98",
+        "android_client_info": {
+          "package_name": "com.example.a216675_wan_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALuosglshQ9PSEWYgW6G1tbaNcGtY8is4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
